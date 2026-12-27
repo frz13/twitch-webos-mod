@@ -68,3 +68,4 @@ This project is not affiliated with Twitch or LG.
 Twitch is a trademark of Twitch Interactive, Inc.
 LG and webOS are trademarks of LG Electronics.
 
+**Created by: [frz](https://github.com/frz13)**
